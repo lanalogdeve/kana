@@ -1,11 +1,11 @@
-# Materials for bcts369道場
+# kkuriMovieMake
 
 **以下は、bcts369道場が管理・提供している各種コンテンツや情報です。**
 
 - [学習内容](/exercises/README.md)
 - [学習・開発環境](./learning-env.md)
 - [推奨ツールやサービスへのリンク](./links/index.md)
-- [Tips](https://github.com/bcts369dojo/materials/blob/master/tips/README.md)
+- [Tips](https://github.com/bcts369dojo/kkuriMovieMake/blob/master/tips/README.md)
 - [道場の運営方針](./management-policy.md)
 - [本道場が考えるエンジニアのレベルについて](./about-engineer-level.md)
 - [写経（ドリル）](./sutra-copying/README.md)
